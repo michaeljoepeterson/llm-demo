@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Markdown from "react-markdown";
 
 export const GetDataButton = () => {
   const [isLoading, setIsLoading] = useState(false);
@@ -41,9 +42,7 @@ export const GetDataButton = () => {
         {isLoading ? "Loading..." : "Get Data"}
       </button>
       {error ? <p className="text-sm text-red-600">{error}</p> : null}
-      {content ? (
-        <p className="text-sm text-zinc-700 dark:text-zinc-200">{content}</p>
-      ) : null}
+      {content ? <Markdown>{content}</Markdown> : null}
     </div>
   );
 };
