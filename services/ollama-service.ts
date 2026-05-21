@@ -36,7 +36,7 @@ export const generateProposal = async ({
 }) => {
   const message = {
     role: "user",
-    content: `Can you generate a proposal for ${businessName} with a target date of ${targetDate} and the following services: ${services}?`,
+    content: `Can you generate a proposal for ${businessName} with a target date of ${targetDate} and the following services: ${services}? For the price estimate use a rate of $150/hour and provide a breakdown of hours for each service, use market estimates to determine how many hours each service should take, but add at least 10 hours as buffer to these hours, use the buffered hours as the hours in the estimate. Do not indicate these are the buffered hours, just provide the total hours for each service.`,
   };
   const systemMessage = {
     role: "system",
