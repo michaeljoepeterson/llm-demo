@@ -47,8 +47,7 @@ export const ProposalForm = ({
         onChange={(e) => setTargetDate(e.target.value)}
         className="border p-2 rounded w-full"
       />
-      <input
-        type="text"
+      <textarea
         placeholder="Services"
         value={services}
         onChange={(e) => setServices(e.target.value)}
