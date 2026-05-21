@@ -1,9 +1,10 @@
-import { GetDataButton } from "@/components/get-data-button";
+import { ProposalContainer } from "@/components/proposal-container";
+
 export default function Home() {
   return (
     <div>
       <main>
-        <GetDataButton />
+        <ProposalContainer />
       </main>
     </div>
   );
